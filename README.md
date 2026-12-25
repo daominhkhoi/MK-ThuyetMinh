@@ -14,21 +14,30 @@ Khi có bản mới, app sẽ hỏi lúc mở lên. Đồng ý thì app tự t�
 
 ## Cách dùng
 
-1. Kéo video vào cửa sổ. Kiểm tra khung đỏ có trùm hết sub, rồi bấm **Quét**.
-2. Soát các câu có dấu `!`. **F3** nhảy tới câu `!` kế tiếp. **Enter** xác nhận câu đúng và xuống dòng. Bỏ chọn cột **Đọc** nếu không muốn đọc câu đó.
-3. Chỉnh mức tiếng gốc rồi bấm **Xuất video**. File mới tên `<phim> - thuyet minh.mp4`, nằm cạnh phim gốc.
+1. Kéo video vào cửa sổ, hoặc bấm **Chọn video**.
+2. Bấm **Tạo video thuyết minh** rồi chờ. File mới tên `<phim> - thuyet minh.mp4`, nằm cạnh phim gốc.
 
 Phim dài 1 giờ 46 phút mất khoảng nửa tiếng trên laptop Ryzen 5 5625U, không cần card đồ họa rời.
 
-Việc đang làm nằm trong thư mục `<phim>.thuyetminh` cạnh phim. Tắt app lúc nào cũng được, mở lại phim đó là làm tiếp. Xong hẳn thì xóa thư mục này.
+Trong lúc làm, máy không tự ngủ. Tắt app giữa chừng cũng được: mở lại phim đó, bấm nút là làm tiếp.
+
+Việc đang làm nằm trong thư mục `<phim>.thuyetminh` cạnh phim. Xuất xong thì app tự xóa thư mục này lúc bạn đóng app hoặc mở phim khác.
+
+### Muốn sửa câu đọc sai
+
+Không bắt buộc. Bấm **Chỉnh sửa** trước khi đóng app, sửa xong bấm **Tạo video thuyết minh** lần nữa để có thêm một file mới.
+
+- Câu có dấu `!` là câu máy không chắc. **F3** nhảy tới câu `!` kế tiếp. **Enter** xác nhận câu đúng và xuống dòng.
+- Bỏ chọn cột **Đọc** nếu không muốn đọc câu đó.
+- Kéo thanh **Tiếng gốc khi có giọng đọc** để chỉnh tiếng phim to hay nhỏ.
 
 ## Khi có trục trặc
 
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Báo thiếu thành phần | Tải và cài lại `MK-ThuyetMinh-Setup.exe` |
-| Không tìm thấy sub | Bật **Chỉnh vùng quét**, xem hình ở giây có sub, kéo khung đỏ cho trùm hết |
-| Câu có dấu `⏱` | Giọng đọc dài hơn chỗ trống. Rút gọn chữ, hoặc vẫn xuất: câu sau sẽ lùi lại một chút |
+| Không tìm thấy sub | App tự mở khung đỏ. Xem hình ở giây có sub, kéo khung cho trùm hết rồi bấm lại |
+| Câu có dấu `⏱` | Giọng đọc dài hơn chỗ trống nên câu sau lùi lại một chút. Rút gọn chữ nếu muốn khớp hơn |
 | Mở video thì báo chuẩn hình không chép nguyên vào MP4 được | App không nén lại hình. Đổi video sang H.264 hoặc H.265 trước |
 
 ## Giới hạn
