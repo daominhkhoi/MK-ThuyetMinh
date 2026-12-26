@@ -2,7 +2,7 @@
 
 App Windows thêm giọng đọc tiếng Việt vào video đã có sẵn sub tiếng Việt cháy trong hình. App tự đọc sub, tạo giọng nam đọc khớp từng câu, rồi xuất video mới. Phim gốc không bị sửa.
 
-Mọi thứ chạy trên máy của bạn, không gửi phim hay lời thoại đi đâu. App chỉ dùng mạng để hỏi xem có bản mới không.
+Đọc sub, tạo giọng và xuất video đều chạy trên máy của bạn, không gửi phim hay lời thoại đi đâu. App dùng mạng để hỏi xem có bản mới không. Nếu bạn dán key Groq thì app còn gửi danh sách tên riêng trong phim cho Groq.
 
 ## Tải và cài
 
@@ -33,6 +33,17 @@ Không bắt buộc. Bấm **Chỉnh sửa** trước khi đóng app, sửa xong
 - Bật **Chỉnh vùng quét** khi phim có thêm chữ khác gần sub, như sub tiếng nước ngoài. Kéo cạnh hay góc khung đỏ cho chỉ còn trùm sub tiếng Việt, app sẽ quét lại.
 - Kéo thanh **Tiếng gốc khi có giọng đọc** để chỉnh tiếng phim to hay nhỏ.
 
+### Đọc tên riêng nước ngoài cho đúng âm
+
+Bình thường tên nước ngoài được đọc theo mặt chữ. Muốn đọc Lucifer thành "lu xi phơ", Eun Seo thành "ưn xơ" thì làm một lần:
+
+1. Tạo key miễn phí ở [console.groq.com/keys](https://console.groq.com/keys).
+2. Mở một video, bấm **Dán key Groq** rồi dán key vào.
+
+Từ đó app tự nhờ Groq cho biết mỗi tên thuộc tiếng nào, rồi tự viết cách đọc. App chỉ gửi danh sách tên, không gửi lời thoại, hình hay tiếng. Key được mã hóa và chỉ lưu trên máy bạn. Mất mạng hay hết lượt miễn phí thì video vẫn làm xong, tên mới được đọc theo mặt chữ.
+
+Tên nào nghe chưa ưng thì bấm **Chỉnh sửa**, chọn **Tên riêng**, sửa cột **Đọc là** rồi bấm **Tạo video thuyết minh** lần nữa. App chỉ đọc lại câu có tên đó và nhớ cách đọc cho các phim sau. Phần này dùng được cả khi không có key.
+
 ## Khi có trục trặc
 
 | Hiện tượng | Cách xử lý |
@@ -47,6 +58,7 @@ Không bắt buộc. Bấm **Chỉnh sửa** trước khi đóng app, sửa xong
 - Sub phải là chữ sáng viền tối, nằm giữa phần dưới của hình. Không đọc được sub chữ tối.
 - Máy vẫn đọc sai khoảng 6 câu trong 100 câu. Phần lớn câu sai có dấu `!`, nhưng không phải tất cả.
 - Mọi nhân vật dùng chung một giọng.
+- Cách đọc tên riêng chỉ gần với âm gốc, vì ghép từ âm tiết tiếng Việt.
 
 ## Ghi công
 
