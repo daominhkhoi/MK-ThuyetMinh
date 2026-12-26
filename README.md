@@ -1,6 +1,6 @@
 # MK Thuyết Minh
 
-App Windows thêm giọng đọc tiếng Việt vào video đã có sẵn sub tiếng Việt cháy trong hình. App tự đọc sub, tạo giọng nam đọc khớp từng câu, rồi xuất video mới. Phim gốc không bị sửa.
+App Windows thêm giọng đọc tiếng Việt vào video đã có sẵn sub tiếng Việt cháy trong hình. App tự đọc sub, tạo giọng nam đọc khớp từng câu, rồi xuất video mới. Người trong phim nói nhanh thì giọng đọc nhanh theo, nói chậm thì đọc chậm lại, để đọc xong vừa lúc chữ tắt. Phim gốc không bị sửa.
 
 Đọc sub, tạo giọng và xuất video đều chạy trên máy của bạn, không gửi phim hay lời thoại đi đâu. App dùng mạng để hỏi xem có bản mới không. Nếu bạn dán key Groq thì app còn gửi danh sách tên riêng trong phim cho Groq.
 
