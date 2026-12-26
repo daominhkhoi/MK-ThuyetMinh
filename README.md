@@ -15,7 +15,7 @@ Khi có bản mới, app sẽ hỏi lúc mở lên. Đồng ý thì app tự t�
 ## Cách dùng
 
 1. Kéo video vào cửa sổ, hoặc bấm **Chọn video**.
-2. Bấm **Tạo video thuyết minh** rồi chờ. File mới tên `<phim> - thuyet minh.mp4`, nằm cạnh phim gốc.
+2. Bấm **Tạo video thuyết minh** rồi chờ. File mới tên `<phim> - thuyet minh.mp4`, nằm cạnh phim gốc. Muốn để chỗ khác thì bấm **Đổi nơi lưu**, app nhớ cho những lần sau.
 
 Phim dài 1 giờ 46 phút mất khoảng nửa tiếng trên laptop Ryzen 5 5625U, không cần card đồ họa rời.
 
@@ -29,6 +29,7 @@ Không bắt buộc. Bấm **Chỉnh sửa** trước khi đóng app, sửa xong
 
 - Câu có dấu `!` là câu máy không chắc. **F3** nhảy tới câu `!` kế tiếp. **Enter** xác nhận câu đúng và xuống dòng.
 - Bỏ chọn cột **Đọc** nếu không muốn đọc câu đó.
+- Bật **Chỉnh vùng quét** khi phim có thêm chữ khác gần sub, như sub tiếng nước ngoài. Kéo cạnh hay góc khung đỏ cho chỉ còn trùm sub tiếng Việt, app sẽ quét lại.
 - Kéo thanh **Tiếng gốc khi có giọng đọc** để chỉnh tiếng phim to hay nhỏ.
 
 ## Khi có trục trặc
@@ -36,7 +37,7 @@ Không bắt buộc. Bấm **Chỉnh sửa** trước khi đóng app, sửa xong
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Báo thiếu thành phần | Tải và cài lại `MK-ThuyetMinh-Setup.exe` |
-| Không tìm thấy sub | App tự mở khung đỏ. Xem hình ở giây có sub, kéo khung cho trùm hết rồi bấm lại |
+| Không tìm thấy sub | App tự mở khung đỏ. Kéo cạnh hay góc khung cho trùm hết sub rồi bấm lại |
 | Câu có dấu `⏱` | Giọng đọc dài hơn chỗ trống nên câu sau lùi lại một chút. Rút gọn chữ nếu muốn khớp hơn |
 | Mở video thì báo chuẩn hình không chép nguyên vào MP4 được | App không nén lại hình. Đổi video sang H.264 hoặc H.265 trước |
 
