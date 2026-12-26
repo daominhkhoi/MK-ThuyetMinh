@@ -29,6 +29,7 @@ Không bắt buộc. Bấm **Chỉnh sửa** trước khi đóng app, sửa xong
 
 - Câu có dấu `!` là câu máy không chắc. **F3** nhảy tới câu `!` kế tiếp. **Enter** xác nhận câu đúng và xuống dòng.
 - Bỏ chọn cột **Đọc** nếu không muốn đọc câu đó.
+- Chữ trong ngoặc vuông như `[tiếng nước chảy]` không được đọc. Muốn đọc thì xóa dấu ngoặc.
 - Bật **Chỉnh vùng quét** khi phim có thêm chữ khác gần sub, như sub tiếng nước ngoài. Kéo cạnh hay góc khung đỏ cho chỉ còn trùm sub tiếng Việt, app sẽ quét lại.
 - Kéo thanh **Tiếng gốc khi có giọng đọc** để chỉnh tiếng phim to hay nhỏ.
 
