@@ -14,23 +14,25 @@ Khi có bản mới, app sẽ hỏi lúc mở lên. Đồng ý thì app tự t�
 
 ## Cách dùng
 
+Trên cùng cửa sổ có bốn giai đoạn: **Chọn phim**, **Chuẩn bị**, **Đang làm**, **Xong**. Tới giai đoạn nào thì app chỉ hiện nút của giai đoạn đó.
+
 1. Kéo video vào cửa sổ, hoặc bấm **Chọn video**.
-2. Bấm **Tạo video thuyết minh** rồi chờ. File mới tên `<phim> - thuyet minh.mp4`, nằm cạnh phim gốc. Muốn để chỗ khác thì bấm **Đổi nơi lưu**, app nhớ cho những lần sau.
+2. Bấm **Tạo video thuyết minh** rồi chờ. File mới tên `<phim> - thuyet minh.mp4`, nằm cạnh phim gốc. Muốn để chỗ khác thì bấm **Đổi nơi lưu** ở giai đoạn Chuẩn bị, app nhớ cho những lần sau.
 
 Phim dài 1 giờ 46 phút mất khoảng nửa tiếng trên laptop Ryzen 5 5625U, không cần card đồ họa rời.
 
-Trong lúc làm, máy không tự ngủ. Tắt app giữa chừng cũng được: mở lại phim đó, bấm nút là làm tiếp.
+Trong lúc làm, máy không tự ngủ. Bấm **Hủy** để dừng, bấm nút lại là làm tiếp.
 
-Việc đang làm nằm trong thư mục `<phim>.thuyetminh` cạnh phim. Xuất xong thì app tự xóa thư mục này lúc bạn đóng app hoặc mở phim khác.
+Việc đang làm nằm trong thư mục `<phim>.thuyetminh` cạnh phim. Tắt app là thư mục này bị xóa. Nếu phim chưa làm xong hoặc có chỗ sửa chưa ghép vào video, app hỏi lại trước khi tắt, vì lần sau phải quét lại từ đầu. Máy mất điện giữa chừng thì thư mục còn nguyên, mở lại phim đó là làm tiếp.
 
 ### Muốn sửa câu đọc sai
 
-Không bắt buộc. Bấm **Chỉnh sửa** trước khi đóng app, sửa xong bấm **Tạo video thuyết minh** lần nữa để có thêm một file mới.
+Không bắt buộc. Khi phim đã Xong, bấm **Sửa câu** trước khi đóng app. Sửa rồi thì nút **Tạo video thuyết minh** hiện lại, bấm để có thêm một file mới. Bấm **Sửa câu** lần nữa để đóng bảng.
 
 - Câu có dấu `!` là câu máy không chắc. **F3** nhảy tới câu `!` kế tiếp. **Enter** xác nhận câu đúng và xuống dòng.
 - Bỏ chọn cột **Đọc** nếu không muốn đọc câu đó.
 - Chữ trong ngoặc vuông như `[tiếng nước chảy]` không được đọc. Muốn đọc thì xóa dấu ngoặc.
-- Bật **Chỉnh vùng quét** khi phim có thêm chữ khác gần sub, như sub tiếng nước ngoài. Kéo cạnh hay góc khung đỏ cho chỉ còn trùm sub tiếng Việt, app sẽ quét lại.
+- Bấm **Chỉnh vùng quét** khi phim có thêm chữ khác gần sub, như sub tiếng nước ngoài. Nếu phim chưa quét, khung đỏ tự ôm theo câu chữ đầu tiên. Kéo cạnh hay góc khung cho chỉ còn trùm sub tiếng Việt, app sẽ quét theo khung đó.
 - Kéo thanh **Tiếng gốc khi có giọng đọc** để chỉnh tiếng phim to hay nhỏ.
 
 ### Đọc tên riêng nước ngoài cho đúng âm
@@ -42,21 +44,21 @@ Bình thường tên nước ngoài được đọc theo mặt chữ. Muốn đ�
 
 Từ đó app tự nhờ Groq cho biết mỗi tên thuộc tiếng nào, rồi tự viết cách đọc. App chỉ gửi danh sách tên, không gửi lời thoại, hình hay tiếng. Key được mã hóa và chỉ lưu trên máy bạn. Mất mạng hay hết lượt miễn phí thì video vẫn làm xong, tên mới được đọc theo mặt chữ.
 
-Tên nào nghe chưa ưng thì bấm **Chỉnh sửa**, chọn **Tên riêng**, sửa cột **Đọc là** rồi bấm **Tạo video thuyết minh** lần nữa. App chỉ đọc lại câu có tên đó và nhớ cách đọc cho các phim sau. Phần này dùng được cả khi không có key.
+Tên nào nghe chưa ưng thì bấm **Tên riêng** khi phim đã Xong, sửa cột **Đọc là** rồi bấm **Tạo video thuyết minh** lần nữa. App chỉ đọc lại câu có tên đó và nhớ cách đọc cho các phim sau. Phần này dùng được cả khi không có key.
 
 ## Khi có trục trặc
 
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Báo thiếu thành phần | Tải và cài lại `MK-ThuyetMinh-Setup.exe` |
-| Không tìm thấy sub | App tự mở khung đỏ. Kéo cạnh hay góc khung cho trùm hết sub rồi bấm lại |
+| Không tìm thấy sub | App tự mở khung đỏ ở chỗ có chữ đầu tiên. Kéo cạnh hay góc khung cho trùm hết sub rồi bấm lại |
 | Câu có dấu `⏱` | Giọng đọc dài hơn chỗ trống nên câu sau lùi lại một chút. Rút gọn chữ nếu muốn khớp hơn |
 | Mở video thì báo chuẩn hình không chép nguyên vào MP4 được | App không nén lại hình. Đổi video sang H.264 hoặc H.265 trước |
 
 ## Giới hạn
 
 - Sub phải là chữ sáng viền tối, nằm giữa phần dưới của hình. Không đọc được sub chữ tối.
-- Máy vẫn đọc sai khoảng 6 câu trong 100 câu. Phần lớn câu sai có dấu `!`, nhưng không phải tất cả.
+- Máy vẫn đọc sai khoảng 2 tới 6 câu trong 100 câu, tùy phim. Phần lớn câu sai có dấu `!`, nhưng không phải tất cả.
 - Mọi nhân vật dùng chung một giọng.
 - Cách đọc tên riêng chỉ gần với âm gốc, vì ghép từ âm tiết tiếng Việt.
 
