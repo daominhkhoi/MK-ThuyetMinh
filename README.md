@@ -1,6 +1,6 @@
 # MK Thuyết Minh
 
-App Windows thêm giọng đọc tiếng Việt vào video đã có sẵn sub tiếng Việt cháy trong hình. App tự đọc sub, tạo giọng nam đọc khớp từng câu, rồi xuất video mới. Người trong phim nói nhanh thì giọng đọc nhanh theo, nói chậm thì đọc chậm lại, để đọc xong vừa lúc chữ tắt. Phim gốc không bị sửa.
+App Windows thêm giọng đọc tiếng Việt vào video đã có sẵn sub tiếng Việt cháy trong hình. App tự đọc sub, tạo giọng nam đọc khớp từng câu, rồi xuất video mới. Người trong phim nói nhanh thì giọng đọc nhanh theo, nói chậm thì đọc chậm lại, để đọc xong vừa lúc chữ tắt. Câu quá ngắn thì xong sớm hơn một chút để tiếng không bị kéo lê. Phim gốc không bị sửa.
 
 Đọc sub, tạo giọng và xuất video đều chạy trên máy của bạn, không gửi phim hay lời thoại đi đâu. App dùng mạng để hỏi xem có bản mới không. Nếu bạn dán key Groq thì app còn gửi danh sách tên riêng trong phim cho Groq.
 
@@ -30,9 +30,10 @@ Việc đang làm nằm trong thư mục `<phim>.thuyetminh` cạnh phim. Tắt 
 Không bắt buộc. Khi phim đã Xong, bấm **Sửa câu** trước khi đóng app. Sửa rồi thì nút **Tạo video thuyết minh** hiện lại, bấm để có thêm một file mới. Bấm **Sửa câu** lần nữa để đóng bảng.
 
 - Câu có dấu `!` là câu máy không chắc. **F3** nhảy tới câu `!` kế tiếp. **Enter** xác nhận câu đúng và xuống dòng.
+- Bấm **▶** để nghe thử, nhanh hay chậm đúng như trong video.
 - Bỏ chọn cột **Đọc** nếu không muốn đọc câu đó.
 - Chữ trong ngoặc vuông như `[tiếng nước chảy]` không được đọc. Muốn đọc thì xóa dấu ngoặc.
-- Bấm **Chỉnh vùng quét** khi phim có thêm chữ khác gần sub, như sub tiếng nước ngoài. Nếu phim chưa quét, khung đỏ tự ôm theo câu chữ đầu tiên. Kéo cạnh hay góc khung cho chỉ còn trùm sub tiếng Việt, app sẽ quét theo khung đó.
+- Bấm **Chỉnh vùng quét** khi phim có thêm chữ khác gần sub, như sub tiếng nước ngoài. Nếu phim chưa quét, khung đỏ tự chỉnh theo câu chữ đầu tiên. Dòng nào lọt một phần ba vào khung là được đọc trọn. Kéo cạnh hay góc khung cho chỉ còn trùm sub tiếng Việt, app sẽ quét theo khung đó.
 - Kéo thanh **Tiếng gốc khi có giọng đọc** để chỉnh tiếng phim to hay nhỏ.
 
 ### Đọc tên riêng nước ngoài cho đúng âm
@@ -54,6 +55,7 @@ Tên nào nghe chưa ưng thì bấm **Tên riêng** khi phim đã Xong, sửa c
 | Không tìm thấy sub | App tự mở khung đỏ ở chỗ có chữ đầu tiên. Kéo cạnh hay góc khung cho trùm hết sub rồi bấm lại |
 | Câu có dấu `⏱` | Giọng đọc dài hơn chỗ trống nên câu sau lùi lại một chút. Rút gọn chữ nếu muốn khớp hơn |
 | Mở video thì báo chuẩn hình không chép nguyên vào MP4 được | App không nén lại hình. Đổi video sang H.264 hoặc H.265 trước |
+| Mở video thì báo không ghi thời gian của từng hình | File hình thô, thiếu mốc giờ. Đổi nó sang MP4 rồi mở lại |
 
 ## Giới hạn
 
