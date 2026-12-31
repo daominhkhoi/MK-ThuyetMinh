@@ -1,6 +1,6 @@
 # MK Thuyết Minh
 
-App Windows thêm giọng đọc tiếng Việt vào video đã có sẵn sub tiếng Việt cháy trong hình. App tự đọc sub, tạo giọng nam đọc khớp từng câu, rồi xuất video mới. Người trong phim nói nhanh thì giọng đọc nhanh theo, nói chậm thì đọc chậm lại, để đọc xong vừa lúc chữ tắt. Câu quá ngắn thì xong sớm hơn một chút để tiếng không bị kéo lê. Phim gốc không bị sửa.
+App Windows thêm giọng đọc tiếng Việt vào video có sẵn sub tiếng Việt cháy trong hình. App tự quét sub, phân tích sắc thái theo lời thoại và âm thanh cảnh gốc (bình thường, căng thẳng, trầm nhẹ, hỏi), tạo giọng nam đọc khớp từng câu rồi xuất video mới. Người trong phim nói nhanh thì giọng đọc nhanh theo, nói chậm thì chậm vừa phải để không bị kéo lê. Phim gốc không bị sửa.
 
 Đọc sub, tạo giọng và xuất video đều chạy trên máy của bạn, không gửi phim hay lời thoại đi đâu. App dùng mạng để hỏi xem có bản mới không. Nếu bạn dán key Groq thì app còn gửi danh sách tên riêng trong phim cho Groq.
 
@@ -29,7 +29,7 @@ Việc đang làm nằm trong thư mục `<phim>.thuyetminh` cạnh phim. Tắt 
 
 Không bắt buộc. Khi phim đã Xong, bấm **Sửa câu** trước khi đóng app. Sửa rồi thì nút **Tạo video thuyết minh** hiện lại, bấm để có thêm một file mới. Bấm **Sửa câu** lần nữa để đóng bảng.
 
-- Câu có dấu `!` là câu máy không chắc. **F3** nhảy tới câu `!` kế tiếp. **Enter** xác nhận câu đúng và xuống dòng.
+- Câu có dấu `!` là câu máy không chắc về chữ quét từ hình; câu có dấu `🔊` là câu máy nghi giọng đọc chưa tròn chữ, nên bấm **▶** nghe thử lại. **F3** nhảy tới câu có dấu kế tiếp. **Enter** xác nhận câu đúng và xuống dòng.
 - Bấm **▶** để nghe thử, nhanh hay chậm đúng như trong video.
 - Bỏ chọn cột **Đọc** nếu không muốn đọc câu đó.
 - Chữ trong ngoặc vuông như `[tiếng nước chảy]` không được đọc. Muốn đọc thì xóa dấu ngoặc.
